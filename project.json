@@ -1,0 +1,21 @@
+{
+  "overview": "A polished tree simulation game where you grow a tree from seed, manage water and soil, collect animals, survive changing weather, and level up over time.",
+  "features": [
+    "Plant a seed and watch it grow into a tree with animated growth stages",
+    "Manage water and soil resources to keep your tree healthy",
+    "Dynamic weather system: Sun, Rain, Heat, and Storms affect your stats",
+    "Earn coins and fruits over time to unlock new animals",
+    "Level up as your points grow",
+    "Save and load your game progress"
+  ],
+  "category": "game",
+  "tags": [
+    "game",
+    "simulation",
+    "tree",
+    "nature",
+    "idle",
+    "casual"
+  ],
+  "last_updated": "2026-04-27T02:33:30.111Z"
+}

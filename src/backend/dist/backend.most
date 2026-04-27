@@ -1,0 +1,15 @@
+// Version: 1.0.0
+type GameState__83189577 =
+  {
+    animals : [Text];
+    coins : Nat;
+    fruits : Nat;
+    level : Nat;
+    planted : Bool;
+    points : Nat;
+    soil : Nat;
+    water : Nat
+  };
+actor {
+  stable var savedGame : ?GameState__83189577
+};

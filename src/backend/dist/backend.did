@@ -1,0 +1,16 @@
+type GameState = 
+ record {
+   animals: vec text;
+   coins: nat;
+   fruits: nat;
+   level: nat;
+   planted: bool;
+   points: nat;
+   soil: nat;
+   water: nat;
+ };
+service : {
+  loadGame: () -> (opt GameState) query;
+  resetGame: () -> ();
+  saveGame: (state: GameState) -> ();
+}

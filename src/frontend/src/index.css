@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Bricolage Grotesque";
+    --font-body: "Figtree";
+    --font-mono: monospace;
+    --radius: 0.75rem;
+
+    /* Nature palette - light mode with sky-to-earth gradient concept */
+    --background: 0.96 0.02 143;
+    --foreground: 0.2 0.08 137;
+    --card: 0.98 0.01 70;
+    --card-foreground: 0.2 0.08 137;
+    --popover: 0.98 0.01 70;
+    --popover-foreground: 0.2 0.08 137;
+
+    /* Primary: Forest green */
+    --primary: 0.5 0.13 142;
+    --primary-foreground: 0.98 0.01 70;
+
+    /* Secondary: Warm earth - ochre */
+    --secondary: 0.72 0.12 74;
+    --secondary-foreground: 0.98 0.01 70;
+    --muted: 0.88 0.05 142;
+    --muted-foreground: 0.45 0.06 142;
+
+    /* Accent: Golden-warm for rewards */
+    --accent: 0.68 0.16 72;
+    --accent-foreground: 0.98 0.01 70;
+
+    /* Destructive: Warm rust */
+    --destructive: 0.55 0.18 22;
+    --destructive-foreground: 0.98 0.01 70;
+
+    --border: 0.92 0.03 142;
+    --input: 0.94 0.02 142;
+    --ring: 0.5 0.13 142;
+
+    /* Chart colors for stats visualization */
+    --chart-1: 0.6 0.14 142;
+    --chart-2: 0.72 0.12 74;
+    --chart-3: 0.68 0.16 72;
+    --chart-4: 0.75 0.11 270;
+    --chart-5: 0.55 0.15 25;
+
+    --sidebar: 0.98 0.01 70;
+    --sidebar-foreground: 0.2 0.08 137;
+    --sidebar-primary: 0.5 0.13 142;
+    --sidebar-primary-foreground: 0.98 0.01 70;
+    --sidebar-accent: 0.88 0.05 142;
+    --sidebar-accent-foreground: 0.35 0.08 137;
+    --sidebar-border: 0.92 0.03 142;
+    --sidebar-ring: 0.5 0.13 142;
+  }
+
+  .dark {
+    /* Dark mode - deep forest night with accent warmth */
+    --background: 0.12 0.04 142;
+    --foreground: 0.92 0.05 70;
+    --card: 0.16 0.05 142;
+    --card-foreground: 0.92 0.05 70;
+    --popover: 0.18 0.05 142;
+    --popover-foreground: 0.92 0.05 70;
+
+    /* Primary: Forest green - brightened for dark */
+    --primary: 0.65 0.16 142;
+    --primary-foreground: 0.12 0.04 142;
+
+    /* Secondary: Warm ochre */
+    --secondary: 0.72 0.12 74;
+    --secondary-foreground: 0.92 0.05 70;
+    --muted: 0.25 0.04 142;
+    --muted-foreground: 0.65 0.08 142;
+
+    /* Accent: Golden glow */
+    --accent: 0.72 0.16 72;
+    --accent-foreground: 0.12 0.04 142;
+
+    --destructive: 0.65 0.18 22;
+    --destructive-foreground: 0.12 0.04 142;
+
+    --border: 0.22 0.05 142;
+    --input: 0.22 0.05 142;
+    --ring: 0.72 0.16 72;
+
+    --chart-1: 0.72 0.14 142;
+    --chart-2: 0.72 0.12 74;
+    --chart-3: 0.78 0.16 72;
+    --chart-4: 0.68 0.15 270;
+    --chart-5: 0.65 0.18 22;
+
+    --sidebar: 0.16 0.05 142;
+    --sidebar-foreground: 0.92 0.05 70;
+    --sidebar-primary: 0.65 0.16 142;
+    --sidebar-primary-foreground: 0.12 0.04 142;
+    --sidebar-accent: 0.25 0.04 142;
+    --sidebar-accent-foreground: 0.85 0.08 70;
+    --sidebar-border: 0.22 0.05 142;
+    --sidebar-ring: 0.72 0.16 72;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .gradient-sky-earth {
+    background: linear-gradient(
+      180deg,
+      oklch(0.78 0.1 220) 0%,
+      oklch(0.74 0.1 200) 30%,
+      oklch(0.68 0.13 160) 65%,
+      oklch(0.58 0.15 142) 100%
+    );
+  }
+
+  .text-balance-display {
+    text-wrap: balance;
+    font-family: var(--font-display);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 20px oklch(0.68 0.16 72 / 0.3);
+  }
+
+  .float-gentle {
+    animation: float-gentle 3s ease-in-out infinite;
+  }
+}
